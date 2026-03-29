@@ -1,3 +1,5 @@
+![spankpy logo](spankpy_logo.png)
+
 # spankpy
 
 A Python script that plays dynamic sound effects based on how fast you move (or "spank") your mouse across your screen! 

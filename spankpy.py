@@ -72,7 +72,7 @@ class SpankDetector:
         print(f"Played sound at volume {volume*100:.0f}%\n")
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description="Mouse Spank Detector")
+    parser = argparse.ArgumentParser(description="spankpy")
     parser.add_argument("--voice", choices=["male", "female"], default="female", help="Which sounds to use")
     args = parser.parse_args()
     
@@ -94,7 +94,7 @@ if __name__ == "__main__":
     detector = SpankDetector(sounds_list)
     
     print("================================")
-    print("  Mouse Spank Detector Active!  ")
+    print("         spankpy Active!        ")
     print("================================")
     print("- Move your mouse aggressively to trigger!")
     print("- Press Ctrl+C in this terminal to stop.")

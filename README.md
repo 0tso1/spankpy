@@ -1,4 +1,4 @@
-# Mouse Spank Detector
+# spankpy
 
 A Python script that plays dynamic sound effects based on how fast you move (or "spank") your mouse across your screen! 
 The harder and faster you move your mouse, the louder the sound that plays.
@@ -20,12 +20,12 @@ pip install -r requirements.txt
 
 By default, the script looks for audio in the `female_sounds` directory.
 ```cmd
-python spank_detector.py
+python spankpy.py
 ```
 
 If you want to use the audio from the `male_sounds` directory instead, pass the `--voice` argument:
 ```cmd
-python spank_detector.py --voice male
+python spankpy.py --voice male
 ```
 
 To stop the detector, simply return to your terminal and press `Ctrl + C`!
